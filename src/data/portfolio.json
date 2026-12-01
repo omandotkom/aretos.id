@@ -1,5 +1,14 @@
 [
   {
+    "title": "generasihidupsukses.com",
+    "url": "https://generasihidupsukses.com",
+    "challenge": "PT. Generasi Hidup Sukses (GHS) adalah perusahaan manufaktur yang bergerak di industri makanan dan minuman, dengan spesialisasi produksi Anggur Perjamuan Kudus dan Hosti Ayat dalam kemasan praktis. PT. GHS memerlukan platform e-commerce kustom yang mampu mengelola katalog produk dengan varian dinamis secara akurat, mengamankan alur transaksi pengguna, serta mengotomatiskan proses pembayaran, pengiriman, hingga penanganan retur/refund yang sebelumnya memakan banyak waktu operasional.",
+    "solution": "Aretos membangun generasihidupsukses.com dengan sistem multi-bucket inventory ledger untuk kontrol stok real-time, autentikasi multi-kanal (WhatsApp OTP, Email OTP, dan Google Login), integrasi payment gateway otomatis, pelacakan kurir terpadu, serta alur manajemen pengembalian dana dan barang yang sistematis.",
+    "impact": "Memangkas beban administrasi manual melalui otomasi transaksi dari hulu ke hilir, menjaga akurasi stok di setiap tahap pesanan, dan menghadirkan pengalaman belanja digital yang cepat, aman, serta transparan bagi pelanggan.",
+    "image": "/images/portfolio/Generasi Hidup Sukses.png",
+    "imageAlt": "Generasi Hidup Sukes"
+  },
+  {
     "title": "Joybox Doll Adoption",
     "challenge": "Joybox membutuhkan aplikasi photobooth yang hasil akhirnya adalah sertifikat adopsi boneka yang otomatis terisi sesuai data dari user",
     "solution": "Membuatkan aplikasi photobooth berbasis web sesuai desain yang diminta oleh pihak Joybox + bonus halaman admin untuk pihak Joybox dapat mengganti template sertifikat adopsi sesuai kebutuhan",
